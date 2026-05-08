@@ -1,0 +1,9 @@
+
+KEY FINDINGS FROM EDA
+=====================
+1. Technology drives the most revenue ($836K) and profit ($145K)
+2. Tables sub-category loses $17,725 due to excessive discounting
+3. West region is the top performer in both sales and profit
+4. Revenue grew ~47% from 2014 to 2017
+5. Discount has a negative correlation with profit (-0.22)
+   -> Higher discounts = lower profit
