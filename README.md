@@ -20,7 +20,7 @@ to uncover revenue trends, profitability gaps, and actionable business insights.
 ---
 
 ## Dashboard Preview
-![Sales Dashboard](dashboards/FINAL_DASHBOARD.png)
+!![Sales Dashboard](https://raw.githubusercontent.com/Ronith13/sales-dashboard-analysis/main/dashboard/FINAL_DASHBOARD.png)
 
 ---
 
@@ -70,7 +70,7 @@ to uncover revenue trends, profitability gaps, and actionable business insights.
 ---
 
 ## Dashboard Preview
-![Sales Dashboard](dashboard/FINAL_DASHBOARD.png)
+![Sales Dashboard](dashboards/FINAL_DASHBOARD.png)
 
 ---
 
@@ -115,7 +115,7 @@ README.md
 ---
 
 ## How to Run
-1. Clone this repo: `git clone https://github.com/YOUR_USERNAME/sales-dashboard-analysis`
+1. Clone this repo: `git clone https://github.com/Ronith13/sales-dashboard-analysis`
 2. Install dependencies: `pip install pandas matplotlib seaborn plotly notebook`
-3. Download the dataset from Kaggle and place it in `data/raw/`
+3. Download the dataset from Kaggle and place it in `dataraw/`
 4. Run the notebooks in order: 01 → 02 → 03 → 04
