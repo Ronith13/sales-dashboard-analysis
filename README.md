@@ -1,5 +1,16 @@
 # Sales Dashboard Analysis
 
+Cleaned and analysed 9,994 retail sales records spanning 4 years, building a 6-chart 
+interactive dashboard that surfaced 47% revenue growth and regional KPI performance trends.
+
+Identified the Tables sub-category as a $17,725 loss driver through correlation analysis 
+(r = −0.22 between discount and profit), translating the finding into an actionable 
+pricing recommendation.
+
+**Stack:** Python, Pandas, Matplotlib, Jupyter Notebook
+
+# Sales Dashboard Analysis
+
 A data analysis project exploring 4 years of retail sales data (2014–2017)
 to uncover revenue trends, profitability gaps, and actionable business insights.
 
