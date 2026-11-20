@@ -46,6 +46,17 @@ to uncover revenue trends, profitability gaps, and actionable business insights.
 
 ---
 
+## Business Recommendations
+
+| Finding | Recommendation |
+|---|---|
+| Tables sub-category loses $17,725 | Cap discounts at 20% on Tables; review supplier cost structure |
+| Discounts above 20% produce negative profit | Implement a discount approval threshold in the sales process |
+| West region outperforms all others | Allocate higher marketing budget to replicate West's model in Central |
+| Technology has 17.4% margin vs Furniture's 2.5% | Prioritise Technology upselling in underperforming regions |
+
+---
+
 ## KPIs at a Glance
 | Metric | Value |
 |---|---|
